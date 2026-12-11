@@ -140,6 +140,19 @@
     content:""; position:absolute; left:50%; top:50%; transform:translate(-35%,-50%);
     border-style:solid; border-width:10px 0 10px 17px; border-color:transparent transparent transparent #fff;
   }
+  /* ── 読みもの（OGI LABの記事へ）2026-12-11 追加 ── */
+  .read{
+    max-width:var(--w); margin:0 auto; background:#0d0d0d; color:#fff;
+    text-align:center; padding:28px 5% 32px;
+    border-top:1px solid rgba(201,162,74,.4); border-bottom:1px solid rgba(201,162,74,.4);
+  }
+  .read__h{margin:0; font-size:clamp(20px,5.6vw,28px); font-weight:700; color:var(--gold-l); letter-spacing:.06em}
+  .read__sub{margin:.4em 0 1.1em; font-size:clamp(12px,3.5vw,15px); color:#ddd}
+  .read__card{display:block; color:#fff; text-decoration:none}
+  .read__card img{display:block; width:100%; height:auto; border:1px solid rgba(201,162,74,.35)}
+  .read__t{display:block; margin:.9em 0 .4em; font-size:clamp(15px,4.2vw,18px); font-weight:700; line-height:1.5}
+  .read__n{display:block; font-size:clamp(12px,3.4vw,14px); color:#bbb; line-height:1.7}
+  .read__ex{color:#e8d49a; white-space:nowrap}
   .sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 
   @media (min-width:680px){
@@ -213,6 +226,21 @@
   <!-- アクセス -->
   <img srcset="assets/s19-420.webp 420w, assets/s19-760.webp 760w, assets/s19.webp 1100w" sizes="(min-width:600px) 600px, 100vw" src="assets/s19.webp" width="1100" height="853" alt="アクセス ACCESS 西宮店 〒662-0063 兵庫県西宮市相生町8-25 イーズハイツ夙川202号／営業時間 9:00-23:00／阪急神戸本線 夙川駅より徒歩5分" loading="lazy" decoding="async">
 </main>
+
+<!-- 読みもの（2026-12-11 追加）：OGI LAB の共通掲載記事へ送る。
+     2026-11-30 MOON決定「OGI LAB と CARAS の相互リンクおよび相互送客」
+     「発信元を明確にした上でのコンテンツの共有」に基づく -->
+<section class="read" aria-label="読みもの">
+  <p class="read__h">経営の裏側を公開しています</p>
+  <p class="read__sub">オーナー 荻田 大樹 が、メディア「OGI LAB」で書いた記事です</p>
+  <a class="read__card" href="https://note.com/ogilab/n/n9a7daa95a556" target="_blank" rel="noopener">
+    <img src="assets/read-ogilab.webp" width="1100" height="576"
+         alt="パーソナルジム経営の裏側を公開します。私たちが透明性を大切にする理由。"
+         loading="lazy" decoding="async">
+    <span class="read__t">パーソナルジム経営の裏側を公開します。<br>私たちが透明性を大切にする理由。</span>
+    <span class="read__n">無料体験・口コミ・値引き・継続率。店舗側の仕組みを、心理学の言葉でそのまま書いています<span class="read__ex">（OGI LAB／note で開きます）</span></span>
+  </a>
+</section>
 
 <footer class="foot">
   <p class="foot__h">お問い合わせ・ご相談は</p>
