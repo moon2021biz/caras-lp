@@ -118,7 +118,12 @@
     font-size:clamp(16px,4.6vw,19px); font-weight:700; letter-spacing:.08em;
   }
   .book__note{margin:.8em 0 1.2em; font-size:clamp(12px,3.4vw,14px); color:#bbb; line-height:1.6}
-  .book__form{color:#e8d49a; font-size:clamp(13px,3.6vw,15px)}
+  /* 2026-12-11：指で押せる高さ（44px）を確保。上下の -10px で文字の位置は元のまま（段の高さは実測で+0.5〜2px） */
+  .book__form{
+    display:inline-flex; align-items:center; justify-content:center;
+    min-height:44px; padding:0 16px; margin:-10px 0;
+    color:#e8d49a; font-size:clamp(13px,3.6vw,15px);
+  }
   /* ── 紹介動画 ── */
   .movie{
     max-width:var(--w); margin:0 auto; background:#0d0d0d; color:#fff;
